@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "John Shelley-Tremblay": {},
+    "Joshua Eyer": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/7b3y5d4t55.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001249",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001249",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.26 GB (74 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG recordings from 18 participants performing a computer-based symptom validity test designed to detect feigned cognitive impairment using the P300 event-related potential. The dataset includes 36 recordings across p300 and simulated-impairment (sim) tasks, recorded with a Brain Products system at 500 Hz. It is a BIDS conversion of a Mendeley Data release.",
+  "methods_description": "EEG was recorded with a Brain Products system at 500 Hz during P300 and simulated-impairment (sim) tasks. Original EEGLAB files were converted to BrainVision float32 format, preserving event markers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "Malingering",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008306"
+    },
+    {
+      "term": "symptom validity test"
+    },
+    {
+      "term": "feigned cognitive impairment"
+    }
+  ],
+  "source_hash": "dd37babbebb8b124f37a953974ff2bf9b2d38e00163528a0fc42248428c2a6f1"
+}
