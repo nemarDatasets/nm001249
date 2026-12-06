@@ -1,0 +1,21 @@
+{
+  "Name": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "John Shelley-Tremblay",
+    "Joshua Eyer"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/7b3y5d4t55/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/7b3y5d4t55.1",
+    "https://data.mendeley.com/datasets/7b3y5d4t55/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

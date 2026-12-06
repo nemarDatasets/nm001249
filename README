@@ -1,0 +1,42 @@
+# Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test. This deposit contains 18 participant(s); 36 EEG recording(s); task(s): p300, sim. Source record: https://data.mendeley.com/datasets/7b3y5d4t55/1.
+This BIDS dataset contains 36 recordings (36 EEGLAB) from 18 subject labels, 8.4 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+John Shelley-Tremblay, Joshua Eyer. "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test". https://data.mendeley.com/datasets/7b3y5d4t55/1. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+
+## Source
+Upstream record: Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test, https://doi.org/10.17632/7b3y5d4t55.1 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.17632/7b3y5d4t55.1
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 18 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
+- The file names carry no task name; the task label `p300` was taken from the upstream record text (the upstream record title names the paradigm 'P300' ("...Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test..."); no file or folder name carries a task name).
+
+- The source recordings were EEGLAB `.set` files (36 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 5.9e-08) and the 9638 event markers inside the recorded samples were preserved.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 36 .fdt file(s); 36 .set file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+
+## At a glance
+
+- 18 participant(s); 36 EEG recording(s); task(s): p300, sim; device (sidecar): Brain Products; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
+
+## Ethics
+
+No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
