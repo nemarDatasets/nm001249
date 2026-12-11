@@ -1,10 +1,41 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)",
+  "description": "A BIDS-formatted EEG dataset of 18 participants (36 recordings) collected for a computer-based symptom validity test that uses the P300 event-related potential to distinguish feigned cognitive impairment from true responding. Recordings cover a P300 task and a simulation (sim) task, sampled at 500 Hz with a Brain Products system. The data are a BIDS conversion of a Mendeley Data release, with EEGLAB files rewritten as BrainVision format.",
+  "methods_description": "EEG was recorded at 500 Hz with a Brain Products system during a laboratory word memory test analogue (P300 and simulation tasks). The original EEGLAB .set files were converted to float32 BrainVision files with MNE-Python and pybv, and the event markers were preserved.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "John Shelley-Tremblay": {},
     "Joshua Eyer": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+    },
+    {
+      "term": "Malingering",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008306"
+    },
+    {
+      "term": "symptom validity test"
+    },
+    {
+      "term": "feigned cognitive impairment"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/7b3y5d4t55.1",
@@ -27,14 +58,11 @@
       "relation_type": "IsDocumentedBy"
     }
   ],
-  "title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.26 GB (74 files)"
   ],
@@ -48,29 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG recordings from 18 participants performing a computer-based symptom validity test designed to detect feigned cognitive impairment using the P300 event-related potential. The dataset includes 36 recordings across p300 and simulated-impairment (sim) tasks, recorded with a Brain Products system at 500 Hz. It is a BIDS conversion of a Mendeley Data release.",
-  "methods_description": "EEG was recorded with a Brain Products system at 500 Hz during P300 and simulated-impairment (sim) tasks. Original EEGLAB files were converted to BrainVision float32 format, preserving event markers.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "P300"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "Malingering",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008306"
-    },
-    {
-      "term": "symptom validity test"
-    },
-    {
-      "term": "feigned cognitive impairment"
-    }
-  ],
-  "source_hash": "dd37babbebb8b124f37a953974ff2bf9b2d38e00163528a0fc42248428c2a6f1"
+  "source_hash": "5d14e377820026906cca91383fc10d37923b8d24936907c0525a082ec0fdd5c0"
 }
