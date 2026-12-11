@@ -1,5 +1,5 @@
 {
-  "Name": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test",
+  "Name": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -9,13 +9,19 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://data.mendeley.com/datasets/7b3y5d4t55/1"
+      "DOI": "10.17632/7b3y5d4t55.1",
+      "URL": "https://data.mendeley.com/datasets/7b3y5d4t55/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.3390/brainsci9050109",
     "https://doi.org/10.17632/7b3y5d4t55.1",
     "https://data.mendeley.com/datasets/7b3y5d4t55/1"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the Mendeley Data release (https://doi.org/10.17632/7b3y5d4t55.1, Version 1, CC-BY-4.0) and Shelley-Tremblay, J. F., Eyer, J. C., & Hill, B. D. (2019), 'A Laboratory Word Memory Test Analogue Differentiates Intentional Feigning from True Responding Using the P300 Event-Related Potential', Brain Sciences 9(5):109 (https://doi.org/10.3390/brainsci9050109).",
+  "EthicsApprovals": [
+    "All participants provided informed consent, and all study procedures and materials were reviewed and approved by the Institutional Review Board. (University of South Alabama; verbatim Brain Sciences 2019 text, Shelley-Tremblay, Eyer, & Hill, doi:10.3390/brainsci9050109, PMC6562842)"
+  ]
 }

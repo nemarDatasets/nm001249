@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test`.
+Automated signal quality and feasibility summary for `Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

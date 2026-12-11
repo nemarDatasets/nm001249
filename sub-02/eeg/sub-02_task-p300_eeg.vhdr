@@ -1,1 +1,65 @@
-/annex/objects/SHA256E-s1363--3c30589f43c2d53d80bbe43cbd2049fd75ca4e78016b3a7c4f54bb639263a18f.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Written using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-02_task-p300_eeg.eeg
+MarkerFile=sub-02_task-p300_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=40
+; Sampling interval in microseconds
+SamplingInterval=2000.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=FP1,,0.1,µV
+Ch2=FP2,,0.1,µV
+Ch3=F7,,0.1,µV
+Ch4=F3,,0.1,µV
+Ch5=FZ,,0.1,µV
+Ch6=F4,,0.1,µV
+Ch7=F8,,0.1,µV
+Ch8=FT7,,0.1,µV
+Ch9=FC3,,0.1,µV
+Ch10=FCZ,,0.1,µV
+Ch11=FC4,,0.1,µV
+Ch12=FT8,,0.1,µV
+Ch13=T3,,0.1,µV
+Ch14=C3,,0.1,µV
+Ch15=CZ,,0.1,µV
+Ch16=C4,,0.1,µV
+Ch17=T4,,0.1,µV
+Ch18=TP7,,0.1,µV
+Ch19=CP3,,0.1,µV
+Ch20=CPZ,,0.1,µV
+Ch21=CP4,,0.1,µV
+Ch22=TP8,,0.1,µV
+Ch23=A1,,0.1,µV
+Ch24=T5,,0.1,µV
+Ch25=P3,,0.1,µV
+Ch26=PZ,,0.1,µV
+Ch27=P4,,0.1,µV
+Ch28=T6,,0.1,µV
+Ch29=A2,,0.1,µV
+Ch30=O1,,0.1,µV
+Ch31=OZ,,0.1,µV
+Ch32=O2,,0.1,µV
+Ch33=FT9,,0.1,µV
+Ch34=FT10,,0.1,µV
+Ch35=PO1,,0.1,µV
+Ch36=PO2,,0.1,µV
+Ch37=HEOR,,0.1,µV
+Ch38=HEOL,,0.1,µV
+Ch39=VEOL,,0.1,µV
+Ch40=VEOU,,0.1,µV
+
+[Comment]
+

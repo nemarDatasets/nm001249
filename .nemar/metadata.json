@@ -20,9 +20,14 @@
       "identifier": "https://nemar.org/dataset/nm001249",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/brainsci9050109",
+      "identifier_type": "DOI",
+      "relation_type": "IsDocumentedBy"
     }
   ],
-  "title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test",
+  "title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",

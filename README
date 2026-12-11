@@ -1,4 +1,4 @@
-# Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test
+# Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)
 
 ## What this dataset is
 
@@ -12,7 +12,8 @@ John Shelley-Tremblay, Joshua Eyer. "Identifying Feigned Cognitive Impairment wi
 
 ## Source
 Upstream record: Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test, https://doi.org/10.17632/7b3y5d4t55.1 (CC-BY-4.0), retrieved 2026-12-06.
-Associated publication: https://doi.org/10.17632/7b3y5d4t55.1
+Associated publication: Shelley-Tremblay, J. F., Eyer, J. C., & Hill, B. D. (2019), Brain Sciences 9(5):109, https://doi.org/10.3390/brainsci9050109 (PMC6562842)
+Upstream dataset title (Mendeley Data v1): "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test" (CC-BY-4.0, https://doi.org/10.17632/7b3y5d4t55.1).
 Participant count: the upstream record's description states no participant count (its other files or its paper may); the 18 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
 
 ## What was converted
@@ -31,7 +32,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+- Ethics and consent: All participants provided informed consent, and all study procedures and materials were reviewed and approved by the Institutional Review Board. (University of South Alabama; verbatim Brain Sciences 2019 text, Shelley-Tremblay, Eyer, & Hill, doi:10.3390/brainsci9050109, PMC6562842)
 
 ## At a glance
 
@@ -39,4 +40,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal value
 
 ## Ethics
 
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+All participants provided informed consent, and all study procedures and materials were reviewed and approved by the Institutional Review Board. (University of South Alabama; verbatim Brain Sciences 2019 text, Shelley-Tremblay, Eyer, & Hill, doi:10.3390/brainsci9050109, PMC6562842)

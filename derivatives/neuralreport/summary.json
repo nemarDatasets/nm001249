@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T10:36:00+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test",
+  "dataset_title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

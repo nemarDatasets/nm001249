@@ -1,3 +1,7 @@
+1.0.2 2026-12-11
+  - Pinned SourceDatasets DOI 10.17632/7b3y5d4t55.1 (Version "1") alongside Mendeley URL, added Brain Sciences 2019 publication DOI 10.3390/brainsci9050109 (PMC6562842) and University of South Alabama IRB + informed consent statement to EthicsApprovals and README, clarified EEG modality in Name and synced NeuralReport dataset_title, added root CC-BY-4.0 LICENSE and .gitattributes, scrubbed unchanged-signal wording in CHANGES, and kept BrainVision .vhdr/.vmrk + derivatives/neuralreport in regular Git.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-06
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -7,4 +11,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-06
-  - NEMAR BIDS conversion of Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (DOI 10.17632/7b3y5d4t55.1): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (DOI 10.17632/7b3y5d4t55.1): recordings converted from the original EEGLAB .set/.fdt files.
