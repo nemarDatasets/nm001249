@@ -1,3 +1,10 @@
+1.0.3 2026-12-15
+  - Remediated Experiment 1 between-subjects structure: split 18 paired sub-01..sub-18 (task-p300/task-sim) into 36 independent participant IDs (sub-ge01..sub-ge18 for Good Effort from 1.set-18.set; sub-sim01..sub-sim18 for Simulators from SIM_01.set-SIM_18.set) under unified task-mwl (Modified Word List).
+  - Aligned participants.tsv, participants.json, *_scans.tsv, and README with the full deidentified source-to-BIDS mapping and Experiment 1 evidence.
+  - Corrected EEG sidecar Manufacturer to Neuroscan (NuAmps), PowerLineFrequency to 60 Hz, HardwareFilters, EEGPlacementScheme to 10-20 system, EOG channels (4 EOG + 36 EEG), and event BIN code descriptions; set EthicsApprovals to the verbatim paper IRB quote.
+  - Regenerated derivatives/neuralreport/ for all 36 participants.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-11
   - Pinned SourceDatasets DOI 10.17632/7b3y5d4t55.1 (Version "1") alongside Mendeley URL, added Brain Sciences 2019 publication DOI 10.3390/brainsci9050109 (PMC6562842) and University of South Alabama IRB + informed consent statement to EthicsApprovals and README, clarified EEG modality in Name and synced NeuralReport dataset_title, added root CC-BY-4.0 LICENSE and .gitattributes, scrubbed unchanged-signal wording in CHANGES, and kept BrainVision .vhdr/.vmrk + derivatives/neuralreport in regular Git.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).

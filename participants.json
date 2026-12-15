@@ -1,5 +1,18 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Deidentified BIDS participant identifier (sub-ge01..sub-ge18 for Good Effort; sub-sim01..sub-sim18 for Simulators)."
+  },
+  "group": {
+    "Description": "Between-subjects experimental arm in Experiment 1 (Shelley-Tremblay et al., 2019).",
+    "Levels": {
+      "good_effort": "Good Effort / Control arm (n = 18; Mendeley files 1.set-18.set, marked 'GE')",
+      "simulator": "Simulated Malingering arm (n = 18; Mendeley files SIM_01.set-SIM_18.set, marked 'SIM')"
+    }
+  },
+  "source_file": {
+    "Description": "Exact source EEGLAB filename in Mendeley Data v1 (10.17632/7b3y5d4t55.1)."
+  },
+  "source_subject_code": {
+    "Description": "Deidentified 3-digit numeric subject prefix from the source EEGLAB header (EEG.subject numeric prefix; any non-numeric characters omitted)."
   }
 }

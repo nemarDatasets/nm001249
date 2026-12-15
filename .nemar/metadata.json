@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)",
-  "description": "A BIDS-formatted EEG dataset of 18 participants (36 recordings) collected for a computer-based symptom validity test that uses the P300 event-related potential to distinguish feigned cognitive impairment from true responding. Recordings cover a P300 task and a simulation (sim) task, sampled at 500 Hz with a Brain Products system. The data are a BIDS conversion of a Mendeley Data release, with EEGLAB files rewritten as BrainVision format.",
-  "methods_description": "EEG was recorded at 500 Hz with a Brain Products system during a laboratory word memory test analogue (P300 and simulation tasks). The original EEGLAB .set files were converted to float32 BrainVision files with MNE-Python and pybv, and the event markers were preserved.",
+  "description": "A BIDS-formatted EEG dataset of 36 independent participants (18 Good Effort, 18 Simulators; 36 recordings) from Experiment 1 of a computer-based symptom validity test (Modified Word List, task-mwl) using the P300 ERP to distinguish feigned cognitive impairment from true responding, sampled at 500 Hz on a Neuroscan NuAmps system and converted from Mendeley Data v1 EEGLAB files to float32 BrainVision format.",
+  "methods_description": "Continuous 40-channel EEG (36 EEG + 4 EOG) was recorded at 500 Hz with a Neuroscan NuAmps system during the Modified Word List (MWL) P300 task. Original EEGLAB .set/.fdt files were converted to float32 BrainVision with MNE-Python and pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {

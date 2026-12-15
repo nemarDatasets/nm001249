@@ -1,0 +1,26 @@
+{
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset.",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Event onset time in sample points (0-indexed; first sample is 0)."
+  },
+  "value": {
+    "Description": "Numeric event trigger code from the source EEGLAB .set event stream (Mendeley Data v1 BIN definitions).",
+    "Levels": {
+      "1": "BASE WORD stimulus (Mendeley BIN Code 1)",
+      "2": "FOIL / Distractor stimulus (Mendeley BIN Code 2; in sub-ge06..sub-ge11, codes 1-5 appear with majority code 3 and 5 events)",
+      "3": "MATCH stimulus (Mendeley BIN Code 3; in sub-ge06..sub-ge11, codes 1-5 appear with majority code 3 and 5 events)",
+      "4": "Undocumented numeric trigger code (1-7 events in sub-ge06..sub-ge11; single occurrence in sub-sim03 and sub-sim05 converted from source trigger 7)",
+      "5": "Undocumented numeric trigger code (25-29 events in sub-ge06..sub-ge11)"
+    }
+  },
+  "trial_type": {
+    "Description": "BrainVision marker type/description label (Comment/<value>)."
+  }
+}

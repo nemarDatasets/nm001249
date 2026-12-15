@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `Identifying Feigned Cognit
 - **Modality**: EEG
 - **Tier**: light
 - **NeuralReport Mode**: metadata_timeline_qc
-- **Subjects Analyzed**: 18
+- **Subjects Analyzed**: 36
 - **Recordings Loaded**: 36 / 36
 - **Total Recording Duration**: 8.4352 hours
 - **Sampling Frequencies (Hz)**: 500.0

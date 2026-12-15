@@ -2,42 +2,80 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test. This deposit contains 18 participant(s); 36 EEG recording(s); task(s): p300, sim. Source record: https://data.mendeley.com/datasets/7b3y5d4t55/1.
-This BIDS dataset contains 36 recordings (36 EEGLAB) from 18 subject labels, 8.4 h of data in total (measured from the file headers).
+Raw BIDS EEG dataset converted from Mendeley Data release v1 (`10.17632/7b3y5d4t55.1`). It contains **36 independent participants** and **36 continuous EEG recordings** (`task-mwl`, Modified Word List P300 symptom validity task), totaling **8.44 hours** (30366.74 s measured from file headers; 9638 event markers preserved).
 
+## Experiment identification and participant independence
 
-## Citation and contact
+The accompanying paper (Shelley-Tremblay, Eyer, & Hill, 2019, *Brain Sciences* 9(5):109, `https://doi.org/10.3390/brainsci9050109`, `PMC6562842`) reports two experiments: Experiment 1 (between-subjects, N = 36: 18 Control/Good Effort vs. 18 Simulators on the 270-stimulus Modified Word List [MWL] task) and Experiment 2 (within-subjects, n = 18 enrolled / 15 analyzed on the 50-trial Revised Modified Word List [RMWL] task).
 
-John Shelley-Tremblay, Joshua Eyer. "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test". https://data.mendeley.com/datasets/7b3y5d4t55/1. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+This Mendeley Data v1 archive (`10.17632/7b3y5d4t55.1`, published 2017-08-29) **represents Experiment 1 (between-subjects, 36 distinct participants)**, established by four independent lines of evidence:
+1. **Upstream registry description:** Mendeley states *"Data Represents 18 Good Effort and 18 Simulators doing an ERP analogue of the Word Memory Test of Paul Green, Subjects Marked 'GE' are Good Effort, and those marked 'SIM' simulated feigning for secondary gain. e.g., malingering."*
+2. **Upstream file inventory:** The release provides 18 Good Effort files (`1.set/.fdt`–`18.set/.fdt`, tagged `GE` in Mendeley file descriptions) and 18 Simulator files (`SIM_01.set/.fdt`–`SIM_18.set/.fdt`).
+3. **Disjoint internal source folders and numeric lab IDs:** Source EEGLAB headers show separate cohort directories (`Good Effort Participants` vs. `Simulator Participants`) and completely non-overlapping 3-digit numeric subject prefixes (`001`–`031`, `201`–`212` for Good Effort vs. `102`–`121` for Simulators).
+4. **Protocol stimulus counts:** Event streams contain ~270 stimulus triggers per recording (typically 30 Base Word, 210 Foil, 30 Match), matching Experiment 1's 270-stimulus MWL paradigm rather than Experiment 2's 50-trial RMWL task.
 
-## Source
-Upstream record: Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test, https://doi.org/10.17632/7b3y5d4t55.1 (CC-BY-4.0), retrieved 2026-12-06.
-Associated publication: Shelley-Tremblay, J. F., Eyer, J. C., & Hill, B. D. (2019), Brain Sciences 9(5):109, https://doi.org/10.3390/brainsci9050109 (PMC6562842)
-Upstream dataset title (Mendeley Data v1): "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test" (CC-BY-4.0, https://doi.org/10.17632/7b3y5d4t55.1).
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 18 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Accordingly, all 36 recordings are organized under **36 separate BIDS participant IDs** (`sub-ge01`–`sub-ge18` for Good Effort; `sub-sim01`–`sub-sim18` for Simulators), aligned 1:1 with `participants.tsv`.
 
-## What was converted
-- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
-- The file names carry no task name; the task label `p300` was taken from the upstream record text (the upstream record title names the paradigm 'P300' ("...Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test..."); no file or folder name carries a task name).
+## Source-to-BIDS mapping (deidentified codes)
 
-- The source recordings were EEGLAB `.set` files (36 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 5.9e-08) and the 9638 event markers inside the recorded samples were preserved.
+| BIDS participant | Group (`group`) | Source `.set` file | Deidentified source numeric code |
+|---|---|---|---|
+| `sub-ge01` | `good_effort` | `1.set` | `001` |
+| `sub-ge02` | `good_effort` | `2.set` | `006` |
+| `sub-ge03` | `good_effort` | `3.set` | `008` |
+| `sub-ge04` | `good_effort` | `4.set` | `011` |
+| `sub-ge05` | `good_effort` | `5.set` | `013` |
+| `sub-ge06` | `good_effort` | `6.set` | `021` |
+| `sub-ge07` | `good_effort` | `7.set` | `022` |
+| `sub-ge08` | `good_effort` | `8.set` | `026` |
+| `sub-ge09` | `good_effort` | `9.set` | `028` |
+| `sub-ge10` | `good_effort` | `10.set` | `030` |
+| `sub-ge11` | `good_effort` | `11.set` | `031` |
+| `sub-ge12` | `good_effort` | `12.set` | `201` |
+| `sub-ge13` | `good_effort` | `13.set` | `202` |
+| `sub-ge14` | `good_effort` | `14.set` | `205` |
+| `sub-ge15` | `good_effort` | `15.set` | `207` |
+| `sub-ge16` | `good_effort` | `16.set` | `209` |
+| `sub-ge17` | `good_effort` | `17.set` | `211` |
+| `sub-ge18` | `good_effort` | `18.set` | `212` |
+| `sub-sim01` | `simulator` | `SIM_01.set` | `102` |
+| `sub-sim02` | `simulator` | `SIM_02.set` | `103` |
+| `sub-sim03` | `simulator` | `SIM_03.set` | `104` |
+| `sub-sim04` | `simulator` | `SIM_04.set` | `106` |
+| `sub-sim05` | `simulator` | `SIM_05.set` | `107` |
+| `sub-sim06` | `simulator` | `SIM_06.set` | `108` |
+| `sub-sim07` | `simulator` | `SIM_07.set` | `109` |
+| `sub-sim08` | `simulator` | `SIM_08.set` | `110` |
+| `sub-sim09` | `simulator` | `SIM_09.set` | `111` |
+| `sub-sim10` | `simulator` | `SIM_10.set` | `112` |
+| `sub-sim11` | `simulator` | `SIM_11.set` | `113` |
+| `sub-sim12` | `simulator` | `SIM_12.set` | `115` |
+| `sub-sim13` | `simulator` | `SIM_13.set` | `116` |
+| `sub-sim14` | `simulator` | `SIM_14.set` | `117` |
+| `sub-sim15` | `simulator` | `SIM_15.set` | `118` |
+| `sub-sim16` | `simulator` | `SIM_16.set` | `119` |
+| `sub-sim17` | `simulator` | `SIM_17.set` | `120` |
+| `sub-sim18` | `simulator` | `SIM_18.set` | `121` |
+
+## Label provenance and event codes
+
+- **`sub-ge01`–`sub-ge18` (`group=good_effort`)**: Control / Good Effort arm from `1.set`–`18.set`.
+- **`sub-sim01`–`sub-sim18` (`group=simulator`)**: Simulated Malingering arm from `SIM_01.set`–`SIM_18.set`.
+- **`task-mwl`**: Modified Word List (MWL) P300 forced-choice recognition task from Experiment 1 (both arms performed the same MWL task under different effort instructions).
+- **Event `value` codes**: Per the Mendeley record description, `1` = `BASE WORD` (`BIN Code 1`), `2` = `FOIL (Distractor)` (`BIN Code 2`), `3` = `MATCH` (`BIN Code 3`). Note: six Good Effort recordings (`sub-ge06`–`sub-ge11`, from `6.set`–`11.set`) contain numeric trigger codes `1`–`5` (with majority `3` and `5` events rather than `2` and `3`), and `sub-sim03` and `sub-sim05` (`SIM_03.set`, `SIM_05.set`) each include a single `4` event converted from source trigger `7`; undocumented codes are preserved verbatim without reinterpretation.
+
+## Recording, channels, and conversion
+
+- **Acquisition hardware (paper Section 2.3):** Neuroscan NuAmps amplifier, 500.0 Hz sampling rate, DC–300 Hz passband, 60 Hz firmware notch filter. Each recording contains 40 channels: 36 EEG channels (`10-20` scalp sites including `A1`, `A2`) and 4 EOG channels (`HEOR`, `HEOL`, `VEOU`, `VEOL`), typed as 36 `EEG` + 4 `EOG` in `*_channels.tsv` and `*_eeg.json`.
+- **Format conversion:** Source EEGLAB `.set`/`.fdt` files (raw continuous data imported from Neuroscan `.cnt` in EEGLAB 14.1.0 with no offline filtering, ICA, or epoching) were rewritten as IEEE `float32` BrainVision (`.vhdr`/`.vmrk`/`.eeg`) using MNE-Python and `pybv`, preserving signal values to float32 precision and all 9638 event markers.
+- **Quality control summary:** `derivatives/neuralreport/` provides an automated NeuralReport QC summary (`README.md`, `dataset_description.json`, `summary.json`, `report.html`).
 
 ## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 36 .fdt file(s); 36 .set file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
 
-## Conversion
+All 72 files in the Mendeley Data v1 release (`36` `.set` and `36` `.fdt` files) correspond 1:1 to the 36 BIDS recordings converted here. The original EEGLAB `.set`/`.fdt` containers are omitted from this BIDS tree and are available at `https://doi.org/10.17632/7b3y5d4t55.1`.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 500.0 Hz.
+## Source, citation, licence, and ethics
 
-## Licence and ethics status (2026-12-06)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics and consent: All participants provided informed consent, and all study procedures and materials were reviewed and approved by the Institutional Review Board. (University of South Alabama; verbatim Brain Sciences 2019 text, Shelley-Tremblay, Eyer, & Hill, doi:10.3390/brainsci9050109, PMC6562842)
-
-## At a glance
-
-- 18 participant(s); 36 EEG recording(s); task(s): p300, sim; device (sidecar): Brain Products; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
-
-## Ethics
-
-All participants provided informed consent, and all study procedures and materials were reviewed and approved by the Institutional Review Board. (University of South Alabama; verbatim Brain Sciences 2019 text, Shelley-Tremblay, Eyer, & Hill, doi:10.3390/brainsci9050109, PMC6562842)
+- **Upstream dataset:** John Shelley-Tremblay & Joshua Eyer (2017), *Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test*, Mendeley Data, V1, `https://doi.org/10.17632/7b3y5d4t55.1` (`https://data.mendeley.com/datasets/7b3y5d4t55/1`), licensed under **CC-BY-4.0** (matching root `LICENSE` and `dataset_description.json`).
+- **Associated publication:** Shelley-Tremblay, J. F., Eyer, J. C., & Hill, B. D. (2019), "A Laboratory Word Memory Test Analogue Differentiates Intentional Feigning from True Responding Using the P300 Event-Related Potential", *Brain Sciences* 9(5):109, `https://doi.org/10.3390/brainsci9050109` (`PMC6562842`).
+- **Ethics approval (verbatim from Section 2.2 of the accompanying paper; University of South Alabama / two public southeastern US universities):** "All participants provided informed consent, and all study procedures and materials were reviewed and approved by the Institutional Review Board."
