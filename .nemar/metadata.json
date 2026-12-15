@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Identifying Feigned Cognitive Impairment with the P300 Using a Computer-Based Symptom Validity Test (EEG Dataset)",
-  "description": "A BIDS-formatted EEG dataset of 36 independent participants (18 Good Effort, 18 Simulators; 36 recordings) from Experiment 1 of a computer-based symptom validity test (Modified Word List, task-mwl) using the P300 ERP to distinguish feigned cognitive impairment from true responding, sampled at 500 Hz on a Neuroscan NuAmps system and converted from Mendeley Data v1 EEGLAB files to float32 BrainVision format.",
-  "methods_description": "Continuous 40-channel EEG (36 EEG + 4 EOG) was recorded at 500 Hz with a Neuroscan NuAmps system during the Modified Word List (MWL) P300 task. Original EEGLAB .set/.fdt files were converted to float32 BrainVision with MNE-Python and pybv.",
+  "description": "Raw BIDS EEG dataset of 36 participants (18 Good Effort controls and 18 simulated malingerers) performing a Modified Word List P300 symptom validity task, an ERP analogue of the Word Memory Test. It supports research on detecting intentional feigning of cognitive impairment using the P300 event-related potential. Continuous 40-channel recordings (36 EEG and 4 EOG) were converted from the Mendeley Data release to BrainVision format with event markers preserved.",
+  "methods_description": "EEG was recorded with a Neuroscan NuAmps amplifier at 500 Hz (DC-300 Hz passband, 60 Hz notch), with 36 scalp EEG channels and 4 EOG channels. Participants completed a 270-stimulus Modified Word List forced-choice recognition task (base words, foils, matches) under either good-effort or simulated-malingering instructions. Source EEGLAB files were converted to BrainVision format using MNE-Python and pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,22 +18,26 @@
       "term": "P300"
     },
     {
-      "term": "Evoked Potentials",
+      "term": "Event-Related Potentials, P300",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018913"
     },
     {
       "term": "Malingering",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008306"
     },
     {
       "term": "symptom validity test"
     },
     {
+      "term": "word memory test"
+    },
+    {
       "term": "feigned cognitive impairment"
+    },
+    {
+      "term": "simulated malingering"
     }
   ],
   "related_identifiers": [
@@ -76,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5d14e377820026906cca91383fc10d37923b8d24936907c0525a082ec0fdd5c0"
+  "source_hash": "b2c2994854bf87f12d21adac200a39e1f9821a7841212fd8340440f607fbabf1"
 }
