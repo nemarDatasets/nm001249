@@ -11,8 +11,5 @@
   },
   "source_file": {
     "Description": "Exact source EEGLAB filename in Mendeley Data v1 (10.17632/7b3y5d4t55.1)."
-  },
-  "source_subject_code": {
-    "Description": "Deidentified 3-digit numeric subject prefix from the source EEGLAB header (EEG.subject numeric prefix; any non-numeric characters omitted)."
   }
 }

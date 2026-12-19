@@ -1,3 +1,6 @@
+1.0.4 2026-12-19
+  - Removed source_subject_code column from participants.tsv/participants.json and mapping table from README.
+
 1.0.3 2026-12-15
   - Remediated Experiment 1 between-subjects structure: split 18 paired sub-01..sub-18 (task-p300/task-sim) into 36 independent participant IDs (sub-ge01..sub-ge18 for Good Effort from 1.set-18.set; sub-sim01..sub-sim18 for Simulators from SIM_01.set-SIM_18.set) under unified task-mwl (Modified Word List).
   - Aligned participants.tsv, participants.json, *_scans.tsv, and README with the full deidentified source-to-BIDS mapping and Experiment 1 evidence.
