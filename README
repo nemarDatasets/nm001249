@@ -11,51 +11,10 @@ The accompanying paper (Shelley-Tremblay, Eyer, & Hill, 2019, *Brain Sciences* 9
 This Mendeley Data v1 archive (`10.17632/7b3y5d4t55.1`, published 2017-08-29) **represents Experiment 1 (between-subjects, 36 distinct participants)**, established by four independent lines of evidence:
 1. **Upstream registry description:** Mendeley states *"Data Represents 18 Good Effort and 18 Simulators doing an ERP analogue of the Word Memory Test of Paul Green, Subjects Marked 'GE' are Good Effort, and those marked 'SIM' simulated feigning for secondary gain. e.g., malingering."*
 2. **Upstream file inventory:** The release provides 18 Good Effort files (`1.set/.fdt`–`18.set/.fdt`, tagged `GE` in Mendeley file descriptions) and 18 Simulator files (`SIM_01.set/.fdt`–`SIM_18.set/.fdt`).
-3. **Disjoint internal source folders and numeric lab IDs:** Source EEGLAB headers show separate cohort directories (`Good Effort Participants` vs. `Simulator Participants`) and completely non-overlapping 3-digit numeric subject prefixes (`001`–`031`, `201`–`212` for Good Effort vs. `102`–`121` for Simulators).
+3. **Disjoint internal source folders:** Source EEGLAB headers show separate cohort directories (`Good Effort Participants` vs. `Simulator Participants`).
 4. **Protocol stimulus counts:** Event streams contain ~270 stimulus triggers per recording (typically 30 Base Word, 210 Foil, 30 Match), matching Experiment 1's 270-stimulus MWL paradigm rather than Experiment 2's 50-trial RMWL task.
 
 Accordingly, all 36 recordings are organized under **36 separate BIDS participant IDs** (`sub-ge01`–`sub-ge18` for Good Effort; `sub-sim01`–`sub-sim18` for Simulators), aligned 1:1 with `participants.tsv`.
-
-## Source-to-BIDS mapping (deidentified codes)
-
-| BIDS participant | Group (`group`) | Source `.set` file | Deidentified source numeric code |
-|---|---|---|---|
-| `sub-ge01` | `good_effort` | `1.set` | `001` |
-| `sub-ge02` | `good_effort` | `2.set` | `006` |
-| `sub-ge03` | `good_effort` | `3.set` | `008` |
-| `sub-ge04` | `good_effort` | `4.set` | `011` |
-| `sub-ge05` | `good_effort` | `5.set` | `013` |
-| `sub-ge06` | `good_effort` | `6.set` | `021` |
-| `sub-ge07` | `good_effort` | `7.set` | `022` |
-| `sub-ge08` | `good_effort` | `8.set` | `026` |
-| `sub-ge09` | `good_effort` | `9.set` | `028` |
-| `sub-ge10` | `good_effort` | `10.set` | `030` |
-| `sub-ge11` | `good_effort` | `11.set` | `031` |
-| `sub-ge12` | `good_effort` | `12.set` | `201` |
-| `sub-ge13` | `good_effort` | `13.set` | `202` |
-| `sub-ge14` | `good_effort` | `14.set` | `205` |
-| `sub-ge15` | `good_effort` | `15.set` | `207` |
-| `sub-ge16` | `good_effort` | `16.set` | `209` |
-| `sub-ge17` | `good_effort` | `17.set` | `211` |
-| `sub-ge18` | `good_effort` | `18.set` | `212` |
-| `sub-sim01` | `simulator` | `SIM_01.set` | `102` |
-| `sub-sim02` | `simulator` | `SIM_02.set` | `103` |
-| `sub-sim03` | `simulator` | `SIM_03.set` | `104` |
-| `sub-sim04` | `simulator` | `SIM_04.set` | `106` |
-| `sub-sim05` | `simulator` | `SIM_05.set` | `107` |
-| `sub-sim06` | `simulator` | `SIM_06.set` | `108` |
-| `sub-sim07` | `simulator` | `SIM_07.set` | `109` |
-| `sub-sim08` | `simulator` | `SIM_08.set` | `110` |
-| `sub-sim09` | `simulator` | `SIM_09.set` | `111` |
-| `sub-sim10` | `simulator` | `SIM_10.set` | `112` |
-| `sub-sim11` | `simulator` | `SIM_11.set` | `113` |
-| `sub-sim12` | `simulator` | `SIM_12.set` | `115` |
-| `sub-sim13` | `simulator` | `SIM_13.set` | `116` |
-| `sub-sim14` | `simulator` | `SIM_14.set` | `117` |
-| `sub-sim15` | `simulator` | `SIM_15.set` | `118` |
-| `sub-sim16` | `simulator` | `SIM_16.set` | `119` |
-| `sub-sim17` | `simulator` | `SIM_17.set` | `120` |
-| `sub-sim18` | `simulator` | `SIM_18.set` | `121` |
 
 ## Label provenance and event codes
 
