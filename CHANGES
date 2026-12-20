@@ -1,5 +1,7 @@
 1.0.4 2026-12-20
-  - Removed source_subject_code column from participants.tsv/participants.json and removed the Source-to-BIDS mapping table and numeric ID-range sentence from README.
+  - Removed the source_subject_code column from participants.tsv and participants.json. The remaining columns are participant_id, group and source_file; source_file holds the publisher's original EEGLAB file names from Mendeley Data v1 (1.set to 18.set for Good Effort, SIM_01.set to SIM_18.set for Simulators).
+  - Removed the Source-to-BIDS mapping table and numeric ID-range sentence from README.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
 1.0.3 2026-12-15
   - Remediated Experiment 1 between-subjects structure: split 18 paired sub-01..sub-18 (task-p300/task-sim) into 36 independent participant IDs (sub-ge01..sub-ge18 for Good Effort from 1.set-18.set; sub-sim01..sub-sim18 for Simulators from SIM_01.set-SIM_18.set) under unified task-mwl (Modified Word List).
